@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "495413302178",
+    "firebase_url": "https://gramakalayanaapp-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "gramakalayanaapp",
+    "storage_bucket": "gramakalayanaapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495413302178:android:877acbfa34d437956118fb",
+        "android_client_info": {
+          "package_name": "com.gramakalyana.sports"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB1gH4AMSk9DeCykYJ9V4l1njDv3hxKaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
